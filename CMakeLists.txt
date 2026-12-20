@@ -156,9 +156,9 @@ add_library(protoc STATIC
 
 add_executable(protoc_exec src/google/protobuf/compiler/main.cc)
 
-target_link_libraries(protoc_exec PRIVATE protobuf protoc)
+target_link_libraries(protoc_exec PRIVATE protoc protobuf)
 
-if (NOT HAVE_ZLIB)
+if (HAVE_ZLIB)
 target_link_libraries(protoc_exec PRIVATE z)
 endif()
 

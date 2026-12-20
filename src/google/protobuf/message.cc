@@ -49,6 +49,9 @@
 #include <google/protobuf/stubs/map-util.h>
 #include <google/protobuf/stubs/stl_util-inl.h>
 
+/// [samuelfzormeister]: c++ stl things.
+#include <iostream>
+
 namespace google {
 namespace protobuf {
 
