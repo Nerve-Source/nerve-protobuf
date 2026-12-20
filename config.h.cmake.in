@@ -1,0 +1,3 @@
+#cmakedefine HASH_MAP_H
+#cmakedefine HASH_NAMESPACE @HASH_NAMESPACE@
+
