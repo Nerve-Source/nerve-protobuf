@@ -35,7 +35,7 @@
 
 #include "config.h"
 
-#if HAVE_ZLIB
+#ifdef HAVE_ZLIB
 #include <google/protobuf/io/gzip_stream.h>
 
 #include <google/protobuf/stubs/common.h>

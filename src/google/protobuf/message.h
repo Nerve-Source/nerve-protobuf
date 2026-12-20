@@ -112,7 +112,7 @@
 #include <vector>
 #include <string>
 
-#ifdef __DECCXX
+#if defined (__DECCXX) || defined(__clang__)
 // HP C++'s iosfwd doesn't work.
 #include <iostream>
 #else
